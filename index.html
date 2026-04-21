@@ -1,625 +1,609 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
-<html>
+<!DOCTYPE html>
+<html lang="uz">
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-  <meta http-equiv="Content-Style-Type" content="text/css">
-  <title></title>
-  <meta name="Generator" content="Cocoa HTML Writer">
-  <meta name="CocoaVersion" content="2685.3">
-  <style type="text/css">
-    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
-    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HSK 3 Lesson 15</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .perspective-1000 { perspective: 1000px; }
+        .transform-style-3d { transform-style: preserve-3d; }
+        .backface-hidden { backface-visibility: hidden; }
+        .rotate-y-180 { transform: rotateY(180deg); }
+        .transition-transform { transition: transform 0.6s cubic-bezier(0.4, 0.2, 0.2, 1); }
+        
+        .tab-btn.active {
+            background-color: #f97316; /* orange-500 */
+            color: white;
+            border-color: #f97316;
+        }
+        
+        .option-btn { transition: all 0.2s; }
+        .option-btn.correct { background-color: #22c55e; color: white; border-color: #22c55e; }
+        .option-btn.wrong { background-color: #ef4444; color: white; border-color: #ef4444; }
+        .option-btn.disabled { opacity: 0.7; cursor: not-allowed; pointer-events: none; }
+        
+        .blank-drop { 
+            display: inline-block; 
+            min-width: 60px; 
+            border-bottom: 2px solid #f97316; 
+            text-align: center;
+            padding: 0 8px;
+            cursor: pointer;
+            height: 30px;
+        }
+    </style>
 </head>
-<body>
-<p class="p1">&lt;!DOCTYPE html&gt;</p>
-<p class="p1">&lt;html lang="uz"&gt;</p>
-<p class="p1">&lt;head&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta charset="UTF-8"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;title&gt;HSK 3 Lesson 15&lt;/title&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;script src="https://cdn.tailwindcss.com"&gt;&lt;/script&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;style&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>.perspective-1000 { perspective: 1000px; }</p>
-<p class="p1"><span class="Apple-converted-space">        </span>.transform-style-3d { transform-style: preserve-3d; }</p>
-<p class="p1"><span class="Apple-converted-space">        </span>.backface-hidden { backface-visibility: hidden; }</p>
-<p class="p1"><span class="Apple-converted-space">        </span>.rotate-y-180 { transform: rotateY(180deg); }</p>
-<p class="p1"><span class="Apple-converted-space">        </span>.transition-transform { transition: transform 0.6s cubic-bezier(0.4, 0.2, 0.2, 1); }</p>
-<p class="p2"><span class="Apple-converted-space">        </span></p>
-<p class="p1"><span class="Apple-converted-space">        </span>.tab-btn.active {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>background-color: #f97316; /* orange-500 */</p>
-<p class="p1"><span class="Apple-converted-space">            </span>color: white;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>border-color: #f97316;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><span class="Apple-converted-space">        </span></p>
-<p class="p1"><span class="Apple-converted-space">        </span>.option-btn { transition: all 0.2s; }</p>
-<p class="p1"><span class="Apple-converted-space">        </span>.option-btn.correct { background-color: #22c55e; color: white; border-color: #22c55e; }</p>
-<p class="p1"><span class="Apple-converted-space">        </span>.option-btn.wrong { background-color: #ef4444; color: white; border-color: #ef4444; }</p>
-<p class="p1"><span class="Apple-converted-space">        </span>.option-btn.disabled { opacity: 0.7; cursor: not-allowed; pointer-events: none; }</p>
-<p class="p2"><span class="Apple-converted-space">        </span></p>
-<p class="p1"><span class="Apple-converted-space">        </span>.blank-drop {<span class="Apple-converted-space"> </span></p>
-<p class="p1"><span class="Apple-converted-space">            </span>display: inline-block;<span class="Apple-converted-space"> </span></p>
-<p class="p1"><span class="Apple-converted-space">            </span>min-width: 60px;<span class="Apple-converted-space"> </span></p>
-<p class="p1"><span class="Apple-converted-space">            </span>border-bottom: 2px solid #f97316;<span class="Apple-converted-space"> </span></p>
-<p class="p1"><span class="Apple-converted-space">            </span>text-align: center;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>padding: 0 8px;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>cursor: pointer;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>height: 30px;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;/style&gt;</p>
-<p class="p1">&lt;/head&gt;</p>
-<p class="p1">&lt;body class="bg-slate-50 text-slate-800 font-sans min-h-screen flex flex-col"&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Header --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;header class="bg-orange-500 text-white shadow-md text-center py-6 px-4"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;h1 class="text-3xl font-bold mb-2"&gt;其他都没什么问题&lt;/h1&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;h2 class="text-xl font-medium opacity-90"&gt;Dilfuza Kāng lǎo shī bilan xitoy tilini o'rganmiz&lt;/h2&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;/header&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Navigation --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;nav class="bg-white shadow-sm sticky top-0 z-10"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="max-w-5xl mx-auto px-4 flex overflow-x-auto gap-2 py-3 scrollbar-hide"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;button onclick="switchTab('flashcards')" id="tab-flashcards" class="tab-btn active flex-shrink-0 px-4 py-2 rounded-full border-2 border-orange-200 text-orange-600 font-semibold hover:bg-orange-50"&gt;Lug'at&lt;/button&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;button onclick="switchTab('dialogues')" id="tab-dialogues" class="tab-btn flex-shrink-0 px-4 py-2 rounded-full border-2 border-orange-200 text-orange-600 font-semibold hover:bg-orange-50"&gt;Matnlar&lt;/button&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;button onclick="switchTab('grammar')" id="tab-grammar" class="tab-btn flex-shrink-0 px-4 py-2 rounded-full border-2 border-orange-200 text-orange-600 font-semibold hover:bg-orange-50"&gt;Grammatika&lt;/button&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;button onclick="switchTab('practice')" id="tab-practice" class="tab-btn flex-shrink-0 px-4 py-2 rounded-full border-2 border-orange-200 text-orange-600 font-semibold hover:bg-orange-50"&gt;Mashqlar&lt;/button&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;button onclick="switchTab('vocabTest')" id="tab-vocabTest" class="tab-btn flex-shrink-0 px-4 py-2 rounded-full border-2 border-orange-200 text-orange-600 font-semibold hover:bg-orange-50"&gt;Lug'at Testi&lt;/button&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;button onclick="switchTab('grammarTest')" id="tab-grammarTest" class="tab-btn flex-shrink-0 px-4 py-2 rounded-full border-2 border-orange-200 text-orange-600 font-semibold hover:bg-orange-50"&gt;Grammatika Testi&lt;/button&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;/nav&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Main Content --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;main class="flex-grow max-w-4xl mx-auto w-full p-4 md:p-6 mb-10"&gt;</p>
-<p class="p2"><span class="Apple-converted-space">        </span></p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Flashcards Section --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;section id="sec-flashcards" class="block"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="flex flex-col items-center gap-6 mt-8"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="text-center text-gray-500 font-medium" id="flashcard-counter"&gt;1 / 21&lt;/div&gt;</p>
-<p class="p2"><span class="Apple-converted-space">                </span></p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Card Container --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="w-80 h-96 perspective-1000 cursor-pointer" onclick="flipCard()"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div id="flashcard-inner" class="relative w-full h-full transform-style-3d transition-transform rounded-2xl shadow-xl"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;!-- Front (Hanzi, Pinyin, Audio) --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="absolute w-full h-full backface-hidden bg-white rounded-2xl border-2 border-orange-100 flex flex-col items-center justify-center p-6"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;button onclick="playAudioFromCard(event)" class="absolute top-4 right-4 p-2 bg-orange-100 text-orange-500 rounded-full hover:bg-orange-200 transition-colors"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                                </span>&lt;svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                                  </span>&lt;path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.536 8.464a5 5 0 010 7.072M18.364 5.636a9 9 0 010 12.728M11 5L6 9H2v6h4l5 4V5z" /&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/svg&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/button&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;h3 id="card-hanzi" class="text-6xl font-bold text-gray-800 mb-4 tracking-wider"&gt;&lt;/h3&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;p id="card-pinyin" class="text-2xl text-gray-500"&gt;&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;!-- Back (Translations) --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="absolute w-full h-full backface-hidden rotate-y-180 bg-orange-50 rounded-2xl border-2 border-orange-200 flex flex-col items-center justify-center p-6 text-center"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div class="mb-4 w-full"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                                </span>&lt;span class="text-sm font-bold text-orange-500 uppercase"&gt;O'zbekcha&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                                </span>&lt;p id="card-uz" class="text-xl font-semibold text-gray-800 mt-1"&gt;&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div class="mb-4 w-full"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                                </span>&lt;span class="text-sm font-bold text-blue-500 uppercase"&gt;Русский&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                                </span>&lt;p id="card-ru" class="text-lg text-gray-800 mt-1"&gt;&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;div class="w-full"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                                </span>&lt;span class="text-sm font-bold text-green-500 uppercase"&gt;English&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                                </span>&lt;p id="card-en" class="text-lg text-gray-800 mt-1"&gt;&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;!-- Controls --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="flex gap-4 mt-4"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;button onclick="prevCard()" class="px-6 py-3 bg-white border border-gray-300 text-gray-700 rounded-full font-bold shadow-sm hover:bg-gray-50 active:scale-95 transition-transform"&gt;&amp;larr; Oldingi&lt;/button&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;button onclick="nextCard()" class="px-6 py-3 bg-orange-500 text-white rounded-full font-bold shadow-sm hover:bg-orange-600 active:scale-95 transition-transform"&gt;Keyingi &amp;rarr;&lt;/button&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/section&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Dialogues Section --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;section id="sec-dialogues" class="hidden space-y-8"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div id="dialogues-container" class="space-y-8"&gt;&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/section&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Grammar Section --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;section id="sec-grammar" class="hidden space-y-6"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div id="grammar-container" class="space-y-6"&gt;&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/section&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Practice Section (Fill in the blanks) --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;section id="sec-practice" class="hidden"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;h3 class="text-2xl font-bold text-gray-800 mb-6"&gt;So'zlarni mos o'ringa qo'ying&lt;/h3&gt;</p>
-<p class="p2"><span class="Apple-converted-space">                </span></p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="mb-6 flex flex-wrap gap-3" id="practice-options"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;!-- Options populated by JS --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="space-y-6 text-lg text-gray-700" id="practice-sentences"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;!-- Sentences populated by JS --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
-<p class="p2"><span class="Apple-converted-space">                </span></p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;button onclick="checkPractice()" class="mt-8 w-full bg-orange-500 text-white font-bold py-3 rounded-xl hover:bg-orange-600 transition-colors"&gt;Tekshirish&lt;/button&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;p id="practice-result" class="mt-4 text-center font-bold text-lg"&gt;&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/section&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Vocab Test Section --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;section id="sec-vocabTest" class="hidden"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;h3 class="text-2xl font-bold text-gray-800 mb-2"&gt;Lug'at Testi&lt;/h3&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;p class="text-gray-500 mb-6"&gt;Ushbu so'zning to'g'ri tarjimasini tanlang:&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;div id="vocab-test-container" class="space-y-8"&gt;&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;button onclick="checkVocabTest()" class="mt-8 w-full bg-orange-500 text-white font-bold py-3 rounded-xl hover:bg-orange-600 transition-colors"&gt;Natijani ko'rish&lt;/button&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;p id="vocab-test-result" class="mt-4 text-center font-bold text-2xl text-orange-600"&gt;&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/section&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- Grammar Test Section --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;section id="sec-grammarTest" class="hidden"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;h3 class="text-2xl font-bold text-gray-800 mb-6"&gt;Grammatika Testi&lt;/h3&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;div id="grammar-test-container" class="space-y-8"&gt;&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;button onclick="checkGrammarTest()" class="mt-8 w-full bg-orange-500 text-white font-bold py-3 rounded-xl hover:bg-orange-600 transition-colors"&gt;Natijani ko'rish&lt;/button&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;p id="grammar-test-result" class="mt-4 text-center font-bold text-2xl text-orange-600"&gt;&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;/section&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;/main&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Footer --&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;footer class="bg-gray-800 text-gray-400 py-6 text-center mt-auto border-t border-gray-700"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="font-medium text-gray-300"&gt;HSK 3 Standard Course - Lesson 15&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="mt-2 text-sm"&gt;&amp;copy; 2026 Dilfuza Kāng lǎo shī (telegram@diffila)&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;/footer&gt;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;script&gt;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>// Data Structures</p>
-<p class="p1"><span class="Apple-converted-space">        </span>const vocabData = [</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ h: "留学", p: "liúxué", uz: "O'qishga ketmoq", ru: "Учиться за границей", en: "Study abroad" },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ h: "水平", p: "shuǐpíng", uz: "Daraja", ru: "Уровень", en: "Level" },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ h: "提高", p: "tígāo", uz: "Oshirmoq", ru: "Повышать", en: "Improve" },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ h: "练习", p: "liànxí", uz: "Mashq qilmoq", ru: "Упражняться", en: "Exercise / Practice" },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ h: "完成", p: "wánchéng", uz: "Tugatmoq", ru: "Завершить", en: "Complete" },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ h: "句子", p: "jùzi", uz: "Gap", ru: "Предложение", en: "Sentence" },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ h: "其他", p: "qítā", uz: "Boshqa", ru: "Другой", en: "Other" },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ h: "发", p: "fā", uz: "Jo'natmoq", ru: "Отправлять", en: "Send" },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ h: "要求", p: "yāoqiú", uz: "Talab", ru: "Требование", en: "Requirement" },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ h: "注意", p: "zhùyì", uz: "Diqqat qilmoq", ru: "Обращать внимание", en: "Pay attention" },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ h: "上网", p: "shàngwǎng", uz: "Internetga kirmoq", ru: "Заходить в интернет", en: "Surf the internet" },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ h: "除了", p: "chúle", uz: "...dan tashqari", ru: "Кроме", en: "Except / Besides" },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ h: "新闻", p: "xīnwén", uz: "Yangilik", ru: "Новости", en: "News" },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ h: "花", p: "huā", uz: "Sarflamoq", ru: "Тратить", en: "Spend" },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ h: "极", p: "jí (le)", uz: "Juda, nihoyatda", ru: "Чрезвычайно", en: "Extremely" },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ h: "节日", p: "jiérì", uz: "Bayram", ru: "Праздник", en: "Festival" },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ h: "举行", p: "jǔxíng", uz: "O'tkazmoq", ru: "Проводить", en: "Hold (an event)" },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ h: "世界", p: "shìjiè", uz: "Dunyo", ru: "Мир", en: "World" },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ h: "街道", p: "jiēdào", uz: "Ko'cha", ru: "Улица", en: "Street" },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ h: "各", p: "gè", uz: "Har bir", ru: "Каждый", en: "Each / Every" },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ h: "文化", p: "wénhuà", uz: "Madaniyat", ru: "Культура", en: "Culture" }</p>
-<p class="p1"><span class="Apple-converted-space">        </span>];</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>const dialoguesData = [</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{</p>
-<p class="p1"><span class="Apple-converted-space">                </span>title: "在办公室 / Ofisda",</p>
-<p class="p1"><span class="Apple-converted-space">                </span>lines: [</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>{ sp: "大山", h: "老师，我来中国留学两年了，但是我的汉语水平提高得一点儿也不快啊。", uz: "Ustoz, men Xitoyga o'qishga kelganimga ikki yil bo'ldi, lekin xitoy tili darajam tez oshmayapti.", ru: "Учитель, я учусь в Китае два года, но мой уровень китайского совсем не растет быстро.", en: "Teacher, I have been studying in China for two years, but my Chinese level is not improving fast at all." },</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>{ sp: "老师", h: "你每天认真学习，做练习、完成作业，一直不错啊。", uz: "Siz har kuni astoydil o'qiysiz, mashqlarni bajarasiz, vazifalarni tugatasiz, doim hammasi yaxshi-ku.", ru: "Вы каждый день усердно учитесь, делаете упражнения, выполняете задания, всегда все хорошо.", en: "You study hard every day, do exercises, finish homework, it's always been good." },</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>{ sp: "大山", h: "这是我昨天的作业，您帮我看看对不对。", uz: "Bu kechagi vazifam, to'g'ri yozganimni ko'rib bering.", ru: "Это мое вчерашнее задание, помогите проверить, правильно ли.", en: "This is my yesterday's homework, please help me see if it's correct." },</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>{ sp: "老师", h: "写得不错，除了这个句子意思有些不清楚外，其他都没什么问题。", uz: "Yaxshi yozilibdi, shu gapning ma'nosi biroz noaniqligidan tashqari, boshqa muammo yo'q.", ru: "Написано неплохо, кроме того, что смысл этого предложения немного неясен, в остальном проблем нет.", en: "Well written, except the meaning of this sentence is a bit unclear, there are no other problems." },</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>{ sp: "大山", h: "谢谢老师！", uz: "Rahmat, ustoz!", ru: "Спасибо, учитель!", en: "Thank you, teacher!" },</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>{ sp: "老师", h: "以后有什么不明白的地方，可以给我打电话或者发电子邮件。", uz: "Keyinchalik tushunarsiz joylari bo'lsa, menga qo'ng'iroq qilishingiz yoki elektron pochta jo'natishingiz mumkin.", ru: "Если в будущем будет что-то непонятно, можете позвонить мне или отправить email.", en: "If there is anything you don't understand in the future, you can call me or send an email." }</p>
-<p class="p1"><span class="Apple-converted-space">                </span>]</p>
-<p class="p1"><span class="Apple-converted-space">            </span>},</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{</p>
-<p class="p1"><span class="Apple-converted-space">                </span>title: "在教室 / Sinfxonada",</p>
-<p class="p1"><span class="Apple-converted-space">                </span>lines: [</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>{ sp: "学生", h: "老师，除了小云，其他人都来了。", uz: "Ustoz, Siaoyundan tashqari hamma keldi.", ru: "Учитель, кроме Сяоюнь, пришли все.", en: "Teacher, besides Xiaoyun, everyone else is here." },</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>{ sp: "老师", h: "比赛马上就要开始了，小云怎么还没来？", uz: "Musobaqa hozir boshlanadi, nega Siaoyun hali kelmadi?", ru: "Соревнование вот-вот начнется, почему Сяоюнь еще не пришла?", en: "The match is about to start, why hasn't Xiaoyun come yet?" },</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>{ sp: "学生", h: "刚才给她打电话了，她在路上呢。", uz: "Hozirgina unga qo'ng'iroq qildim, u yo'lda ekan.", ru: "Только что звонили ей, она в пути.", en: "Just called her, she is on the way." },</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>{ sp: "老师", h: "不等她了，我先给大家讲讲这次比赛的要求和一些需要注意的地方。", uz: "Uni kutmaymiz, men avval hammaga bu musobaqaning talablari va e'tibor qaratish kerak bo'lgan ba'zi joylarini tushuntirib beraman.", ru: "Не будем ее ждать, я сначала расскажу всем о требованиях этого соревнования и на что обратить внимание.", en: "Let's not wait for her, I'll first tell everyone the requirements of this match and some things to note." },</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>{ sp: "学生", h: "老师，您放心，今天的比赛我们一定能拿第一。", uz: "Ustoz, xotirjam bo'ling, bugungi musobaqada biz albatta birinchi o'rinni olamiz.", ru: "Учитель, не волнуйтесь, в сегодняшнем соревновании мы точно займем первое место.", en: "Teacher, don't worry, we will definitely get first place in today's match." }</p>
-<p class="p1"><span class="Apple-converted-space">                </span>]</p>
-<p class="p1"><span class="Apple-converted-space">            </span>},</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{</p>
-<p class="p1"><span class="Apple-converted-space">                </span>title: "在休息室 / Dam olish xonasida",</p>
-<p class="p1"><span class="Apple-converted-space">                </span>lines: [</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>{ sp: "同事", h: "现在用电脑上网真方便啊！", uz: "Hozir kompyuterda internetga kirish juda qulay!", ru: "Сейчас пользоваться интернетом на компьютере так удобно!", en: "It is so convenient to use a computer to surf the internet now!" },</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>{ sp: "小刚", h: "是啊，除了看新闻，人们还可以在网上听歌、看电影、买东西。", uz: "Ha, yangiliklarni ko'rishdan tashqari, odamlar internetda qo'shiq eshitishlari, kino ko'rishlari, narsalar sotib olishlari ham mumkin.", ru: "Да, кроме просмотра новостей, люди могут слушать музыку, смотреть фильмы, покупать вещи в интернете.", en: "Yes, besides reading news, people can also listen to songs, watch movies, and buy things online." },</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>{ sp: "同事", h: "对了，你从网上买的那件衣服呢？怎么没见你穿？", uz: "Aytgancha, internetdan sotib olgan kiyimingiz qani? Nega kiyganingizni ko'rmadim?", ru: "Кстати, где та одежда, которую ты купил в интернете? Почему не вижу на тебе?", en: "By the way, where are the clothes you bought online? Why haven't I seen you wear them?" },</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>{ sp: "小刚", h: "那件衣服我穿着有点儿小，给我弟弟了。", uz: "U kiyim menga biroz kichkina keldi, ukamga berdim.", ru: "Та одежда оказалась мне маловата, отдал младшему брату.", en: "Those clothes were a bit small for me, I gave them to my younger brother." },</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>{ sp: "同事", h: "他满意吗？", uz: "U xursandmi?", ru: "Он доволен?", en: "Is he satisfied?" },</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>{ sp: "小刚", h: "不用花钱，还有新衣服穿，他满意极了。", uz: "Pul sarflamay, yangi kiyim kiydi, u judayam xursand.", ru: "Не тратя денег, получить новую одежду, он очень доволен.", en: "Without spending money, having new clothes to wear, he is extremely satisfied." }</p>
-<p class="p1"><span class="Apple-converted-space">                </span>]</p>
-<p class="p1"><span class="Apple-converted-space">            </span>},</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{</p>
-<p class="p1"><span class="Apple-converted-space">                </span>title: "关于节日 / Bayram haqida",</p>
-<p class="p1"><span class="Apple-converted-space">                </span>lines: [</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>{ sp: "旁白", h: "除了春节、中秋节以外，啤酒节也是这里很重要的一个节日。这个地方每年夏天都要举行一次啤酒节。在啤酒节上，你可以喝到世界上不同地方的啤酒。除了喝啤酒，你还可以在街道两边看到世界上不同地方的歌舞。你想不想了解世界各个地方的啤酒文化？来这里的啤酒节看看吧。", uz: "Bahor bayrami, Kuz o'rtasi bayramidan tashqari, Pivo bayrami ham bu yerdagi muhim bayramlardan biridir. Bu joyda har yozda bir marta pivo bayrami o'tkaziladi. Pivo bayramida siz dunyoning turli joylaridagi pivolarni tatib ko'rishingiz mumkin. Pivo ichishdan tashqari, ko'chaning ikki chetida dunyoning turli joylaridagi qo'shiq va raqslarni ko'rishingiz mumkin. Dunyoning turli joylaridagi pivo madaniyati bilan tanishishni xohlaysizmi? Bu yerdagi pivo bayramiga kelib ko'ring.", ru: "Кроме Праздника весны и Праздника середины осени, Фестиваль пива также является важным праздником здесь. В этом месте каждое лето проводится фестиваль пива. На фестивале пива вы можете попробовать пиво из разных уголков мира. Кроме питья пива, по обеим сторонам улицы вы можете увидеть песни и танцы из разных уголков мира. Хотите узнать о пивной культуре разных мест мира? Приходите посмотреть на здешний фестиваль пива.", en: "Besides the Spring Festival and Mid-Autumn Festival, the Beer Festival is also a very important festival here. A beer festival is held here once every summer. At the beer festival, you can drink beer from different places in the world. Besides drinking beer, you can also see songs and dances from different places in the world on both sides of the street. Do you want to learn about the beer culture of various places in the world? Come and see the beer festival here." }</p>
-<p class="p1"><span class="Apple-converted-space">                </span>]</p>
-<p class="p1"><span class="Apple-converted-space">            </span>}</p>
-<p class="p1"><span class="Apple-converted-space">        </span>];</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>const grammarData = [</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{</p>
-<p class="p1"><span class="Apple-converted-space">                </span>h: "1. 除了…(以外)，都/还/也…",</p>
-<p class="p1"><span class="Apple-converted-space">                </span>uz: "\"...dan tashqari\" ma'nosini bildiradi. \"都\" (hammasi) qolganlari bir xilligini bildirsa, \"还/也\" (ham) qo'shimcha ekanligini bildiradi.",</p>
-<p class="p1"><span class="Apple-converted-space">                </span>ru: "Означает «кроме / помимо». «都» указывает на общее сходство остальных, а «还/也» означает дополнение.",</p>
-<p class="p1"><span class="Apple-converted-space">                </span>en: "Means 'except/besides'. '都' indicates similarity for the rest, while '还/也' indicates an addition.",</p>
-<p class="p1"><span class="Apple-converted-space">                </span>ex_h: "除了他以外，大家都来了。 / 除了唱歌以外，他还喜欢跳舞。",</p>
-<p class="p1"><span class="Apple-converted-space">                </span>ex_u: "Undan tashqari hamma keldi. / Qo'shiq aytishdan tashqari, u raqsga tushishni ham yaxshi ko'radi."</p>
-<p class="p1"><span class="Apple-converted-space">            </span>},</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{</p>
-<p class="p1"><span class="Apple-converted-space">                </span>h: "2. 疑问代词活用: 什么",</p>
-<p class="p1"><span class="Apple-converted-space">                </span>uz: "\"什么\" so'roq olmoshi aniq bo'lmagan shaxs yoki narsani ifodalash uchun ishlatilishi mumkin (biror nima).",</p>
-<p class="p1"><span class="Apple-converted-space">                </span>ru: "Вопросительное местоимение «什么» может использоваться для обозначения неопределенного лица или вещи (что-то).",</p>
-<p class="p1"><span class="Apple-converted-space">                </span>en: "The interrogative pronoun '什么' can be used to refer to an uncertain person or thing (something).",</p>
-<p class="p1"><span class="Apple-converted-space">                </span>ex_h: "以后有什么不明白的地方，可以给我打电话。",</p>
-<p class="p1"><span class="Apple-converted-space">                </span>ex_u: "Keyinchalik biror tushunarsiz joyi bo'lsa, menga qo'ng'iroq qilishingiz mumkin."</p>
-<p class="p1"><span class="Apple-converted-space">            </span>},</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{</p>
-<p class="p1"><span class="Apple-converted-space">                </span>h: "3. 程度的表达：极了",</p>
-<p class="p1"><span class="Apple-converted-space">                </span>uz: "\"极了\" so'zi sifat yoki fe'ldan keyin kelib, \"juda, nihoyatda\" degan ma'noni (eng yuqori daraja) bildiradi.",</p>
-<p class="p1"><span class="Apple-converted-space">                </span>ru: "«极了» ставится после прилагательного или глагола, чтобы выразить «очень, чрезвычайно» (высшую степень).",</p>
-<p class="p1"><span class="Apple-converted-space">                </span>en: "'极了' comes after an adjective or verb to mean 'extremely' (the highest degree).",</p>
-<p class="p1"><span class="Apple-converted-space">                </span>ex_h: "他满意极了。",</p>
-<p class="p1"><span class="Apple-converted-space">                </span>ex_u: "U judayam xursand (qoniqqan)."</p>
-<p class="p1"><span class="Apple-converted-space">            </span>}</p>
-<p class="p1"><span class="Apple-converted-space">        </span>];</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>const practiceSentences = [</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ text: "1. 王经理，电子邮件我已经给您（___）过去了。", ans: "发" },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ text: "2. 你每天跟谁（___）口语？", ans: "练习" },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ text: "3. 已经夜里12点多了，但是今天的作业我还没（___）。", ans: "完成" },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ text: "4. 这个月我的钱都（___）完了，不能再买新衣服了。", ans: "花" },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ text: "5. 我在这里只学了三个月汉语，但是水平（___）了不少。", ans: "提高" }</p>
-<p class="p1"><span class="Apple-converted-space">        </span>];</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>const grammarQuizData = [</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ q: "我们班除了大山，其他人都（ <span class="Apple-converted-space">  </span>）。", opts: ["来了", "来", "去", "不"], a: 0 },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ q: "以后有（ <span class="Apple-converted-space">  </span>）不明白的地方，可以给我打电话。", opts: ["什么", "怎么", "哪个", "几"], a: 0 },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ q: "这个月钱都花完了，不能（ <span class="Apple-converted-space">  </span>）买新衣服了。", opts: ["再", "又", "还", "也"], a: 0 },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ q: "除了星期天，他每天（ <span class="Apple-converted-space">  </span>）工作。", opts: ["都", "还", "又", "也"], a: 0 },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ q: "外面冷（ <span class="Apple-converted-space">  </span>），我们别出去了。", opts: ["极了", "很", "非常", "极"], a: 0 },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ q: "这个句子意思有些不清楚（ <span class="Apple-converted-space">  </span>），其他都没问题。", opts: ["外", "里", "中", "前"], a: 0 },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ q: "刚才电视上的那条新闻真有（ <span class="Apple-converted-space">  </span>）。", opts: ["意思", "问题", "要求", "注意"], a: 0 },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ q: "这件新衣服我满意（ <span class="Apple-converted-space">  </span>）。", opts: ["极了", "十分", "太", "最"], a: 0 },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ q: "除了唱歌，他（ <span class="Apple-converted-space">  </span>）喜欢跳舞。", opts: ["还", "都", "不", "很"], a: 0 },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ q: "那个饭馆有没有（ <span class="Apple-converted-space">  </span>）特别好吃的菜？", opts: ["什么", "怎么", "哪儿", "为什么"], a: 0 },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ q: "周末你有没有（ <span class="Apple-converted-space">  </span>）打算？", opts: ["什么", "为什么", "怎么", "哪"], a: 0 },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ q: "除了这个以外，别的我（ <span class="Apple-converted-space">  </span>）懂了。", opts: ["都", "还", "再", "极了"], a: 0 },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ q: "小狗可爱（ <span class="Apple-converted-space">  </span>）。", opts: ["极了", "很", "非常", "特别"], a: 0 },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ q: "汉字除了这个以外，其他的我（ <span class="Apple-converted-space">  </span>）认识。", opts: ["都", "还", "也", "再"], a: 0 },</p>
-<p class="p1"><span class="Apple-converted-space">            </span>{ q: "上网除了看新闻，还（ <span class="Apple-converted-space">  </span>）听音乐。", opts: ["可以", "能不能", "会", "有"], a: 0 }</p>
-<p class="p1"><span class="Apple-converted-space">        </span>];</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>// State variables</p>
-<p class="p1"><span class="Apple-converted-space">        </span>let currentCardIndex = 0;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>let selectedPracticeWord = null;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>let practiceAnswers = Array(5).fill(null);</p>
-<p class="p1"><span class="Apple-converted-space">        </span>let vocabSelections = [];</p>
-<p class="p1"><span class="Apple-converted-space">        </span>let grammarSelections = Array(15).fill(null);</p>
-<p class="p1"><span class="Apple-converted-space">        </span>let generatedVocabQuiz = [];</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>// Utilities</p>
-<p class="p1"><span class="Apple-converted-space">        </span>function playAudio(text) {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>if ('speechSynthesis' in window) {</p>
-<p class="p1"><span class="Apple-converted-space">                </span>window.speechSynthesis.cancel();</p>
-<p class="p1"><span class="Apple-converted-space">                </span>const utterance = new SpeechSynthesisUtterance(text);</p>
-<p class="p1"><span class="Apple-converted-space">                </span>utterance.lang = 'zh-CN';</p>
-<p class="p1"><span class="Apple-converted-space">                </span>utterance.rate = 0.9;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>window.speechSynthesis.speak(utterance);</p>
-<p class="p1"><span class="Apple-converted-space">            </span>}</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>function playAudioFromCard(event) {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>event.stopPropagation(); // prevent flipping</p>
-<p class="p1"><span class="Apple-converted-space">            </span>playAudio(vocabData[currentCardIndex].h);</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>// Tabs</p>
-<p class="p1"><span class="Apple-converted-space">        </span>function switchTab(tabId) {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>document.querySelectorAll('section').forEach(sec =&gt; sec.classList.add('hidden'));</p>
-<p class="p1"><span class="Apple-converted-space">            </span>document.querySelectorAll('.tab-btn').forEach(btn =&gt; btn.classList.remove('active'));</p>
-<p class="p2"><span class="Apple-converted-space">            </span></p>
-<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById(`sec-${tabId}`).classList.remove('hidden');</p>
-<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById(`tab-${tabId}`).classList.add('active');</p>
-<p class="p2"><span class="Apple-converted-space">            </span></p>
-<p class="p1"><span class="Apple-converted-space">            </span>if (tabId === 'flashcards') updateCardUI();</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>// Flashcards Logic</p>
-<p class="p1"><span class="Apple-converted-space">        </span>function updateCardUI() {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const card = vocabData[currentCardIndex];</p>
-<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('card-hanzi').textContent = card.h;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('card-pinyin').textContent = card.p;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('card-uz').textContent = card.uz;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('card-ru').textContent = card.ru;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('card-en').textContent = card.en;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('flashcard-counter').textContent = `${currentCardIndex + 1} / ${vocabData.length}`;</p>
-<p class="p2"><span class="Apple-converted-space">            </span></p>
-<p class="p1"><span class="Apple-converted-space">            </span>const inner = document.getElementById('flashcard-inner');</p>
-<p class="p1"><span class="Apple-converted-space">            </span>inner.classList.remove('rotate-y-180');</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>function flipCard() {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const inner = document.getElementById('flashcard-inner');</p>
-<p class="p1"><span class="Apple-converted-space">            </span>inner.classList.toggle('rotate-y-180');</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>function nextCard() {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>currentCardIndex = (currentCardIndex + 1) % vocabData.length;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>updateCardUI();</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>function prevCard() {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>currentCardIndex = (currentCardIndex - 1 + vocabData.length) % vocabData.length;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>updateCardUI();</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>// Render Dialogues</p>
-<p class="p1"><span class="Apple-converted-space">        </span>function renderDialogues() {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const container = document.getElementById('dialogues-container');</p>
-<p class="p1"><span class="Apple-converted-space">            </span>let html = '';</p>
-<p class="p1"><span class="Apple-converted-space">            </span>dialoguesData.forEach(dialogue =&gt; {</p>
-<p class="p1"><span class="Apple-converted-space">                </span>html += `&lt;div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h3 class="text-xl font-bold text-gray-800 mb-4 border-b pb-2"&gt;${dialogue.title}&lt;/h3&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="space-y-4"&gt;`;</p>
-<p class="p2"><span class="Apple-converted-space">                </span></p>
-<p class="p1"><span class="Apple-converted-space">                </span>dialogue.lines.forEach(line =&gt; {</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>const safeH = line.h.replace(/'/g, "\\'");</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>html += `</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="flex flex-col sm:flex-row gap-4 p-3 rounded-lg hover:bg-orange-50 transition-colors"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="sm:w-1/2"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;p class="text-lg text-gray-800"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                                </span>&lt;span class="font-bold text-orange-600"&gt;${line.sp}:&lt;/span&gt;<span class="Apple-converted-space"> </span></p>
-<p class="p1"><span class="Apple-converted-space">                                </span>${line.h}</p>
-<p class="p1"><span class="Apple-converted-space">                                </span>&lt;button onclick="playAudio('${safeH}')" class="inline-block ml-2 text-orange-400 hover:text-orange-600"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                                      </span>&lt;path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.536 8.464a5 5 0 010 7.072M18.364 5.636a9 9 0 010 12.728M11 5L6 9H2v6h4l5 4V5z" /&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                                    </span>&lt;/svg&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                                </span>&lt;/button&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="sm:w-1/2 text-sm text-gray-600 space-y-1 border-l-2 border-orange-100 pl-4"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;p&gt;&lt;span class="font-bold text-orange-500 uppercase text-xs"&gt;Uz:&lt;/span&gt; ${line.uz}&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;p&gt;&lt;span class="font-bold text-blue-500 uppercase text-xs"&gt;Ru:&lt;/span&gt; ${line.ru}&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;p&gt;&lt;span class="font-bold text-green-500 uppercase text-xs"&gt;En:&lt;/span&gt; ${line.en}&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;`;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>});</p>
-<p class="p2"><span class="Apple-converted-space">                </span></p>
-<p class="p1"><span class="Apple-converted-space">                </span>html += `&lt;/div&gt;&lt;/div&gt;`;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>});</p>
-<p class="p1"><span class="Apple-converted-space">            </span>container.innerHTML = html;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>// Render Grammar</p>
-<p class="p1"><span class="Apple-converted-space">        </span>function renderGrammar() {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const container = document.getElementById('grammar-container');</p>
-<p class="p1"><span class="Apple-converted-space">            </span>let html = '';</p>
-<p class="p1"><span class="Apple-converted-space">            </span>grammarData.forEach(item =&gt; {</p>
-<p class="p1"><span class="Apple-converted-space">                </span>html += `</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h3 class="text-2xl font-bold text-orange-600 mb-4"&gt;${item.h}&lt;/h3&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="bg-orange-50 p-4 rounded-xl border border-orange-100"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;span class="font-bold text-orange-500 uppercase text-xs"&gt;O'zbekcha&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;p class="mt-1"&gt;${item.uz}&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="bg-blue-50 p-4 rounded-xl border border-blue-100"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;span class="font-bold text-blue-500 uppercase text-xs"&gt;Русский&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;p class="mt-1"&gt;${item.ru}&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;div class="bg-green-50 p-4 rounded-xl border border-green-100"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;span class="font-bold text-green-500 uppercase text-xs"&gt;English&lt;/span&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>&lt;p class="mt-1"&gt;${item.en}&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="bg-gray-50 p-4 rounded-xl border border-gray-200"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="font-bold text-gray-700"&gt;Misol (Example):&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="text-lg text-gray-900"&gt;${item.ex_h}&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>&lt;p class="text-gray-500"&gt;${item.ex_u}&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;/div&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;`;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>});</p>
-<p class="p1"><span class="Apple-converted-space">            </span>container.innerHTML = html;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>// Practice Logic</p>
-<p class="p1"><span class="Apple-converted-space">        </span>function renderPractice() {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const words = ["发", "练习", "完成", "花", "提高"];</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const optsContainer = document.getElementById('practice-options');</p>
-<p class="p1"><span class="Apple-converted-space">            </span>let optsHtml = '';</p>
-<p class="p1"><span class="Apple-converted-space">            </span>words.forEach((w, i) =&gt; {</p>
-<p class="p1"><span class="Apple-converted-space">                </span>optsHtml += `&lt;button onclick="selectPracticeWord('${w}', this)" class="px-4 py-2 bg-orange-100 text-orange-700 font-bold rounded-lg border border-orange-300 hover:bg-orange-200"&gt;${w}&lt;/button&gt;`;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>});</p>
-<p class="p1"><span class="Apple-converted-space">            </span>optsContainer.innerHTML = optsHtml;</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">            </span>const sContainer = document.getElementById('practice-sentences');</p>
-<p class="p1"><span class="Apple-converted-space">            </span>let sHtml = '';</p>
-<p class="p1"><span class="Apple-converted-space">            </span>practiceSentences.forEach((s, i) =&gt; {</p>
-<p class="p1"><span class="Apple-converted-space">                </span>const parts = s.text.split("___");</p>
-<p class="p1"><span class="Apple-converted-space">                </span>sHtml += `&lt;p class="leading-loose bg-gray-50 p-3 rounded-lg border border-gray-100"&gt;${parts[0]}&lt;span class="blank-drop" id="p-blank-${i}" onclick="fillPracticeBlank(${i})"&gt;&lt;/span&gt;${parts[1]}&lt;/p&gt;`;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>});</p>
-<p class="p1"><span class="Apple-converted-space">            </span>sContainer.innerHTML = sHtml;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>let selectedPracticeBtn = null;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>function selectPracticeWord(word, btn) {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>selectedPracticeWord = word;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>if (selectedPracticeBtn) selectedPracticeBtn.classList.remove('ring-2', 'ring-orange-500');</p>
-<p class="p1"><span class="Apple-converted-space">            </span>selectedPracticeBtn = btn;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>btn.classList.add('ring-2', 'ring-orange-500');</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>function fillPracticeBlank(index) {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>if (!selectedPracticeWord) return;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const blank = document.getElementById(`p-blank-${index}`);</p>
-<p class="p1"><span class="Apple-converted-space">            </span>blank.textContent = selectedPracticeWord;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>practiceAnswers[index] = selectedPracticeWord;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>// Deselect</p>
-<p class="p1"><span class="Apple-converted-space">            </span>selectedPracticeWord = null;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>if (selectedPracticeBtn) selectedPracticeBtn.classList.remove('ring-2', 'ring-orange-500');</p>
-<p class="p1"><span class="Apple-converted-space">            </span>selectedPracticeBtn = null;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>function checkPractice() {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>let correct = 0;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>practiceAnswers.forEach((ans, i) =&gt; {</p>
-<p class="p1"><span class="Apple-converted-space">                </span>const blank = document.getElementById(`p-blank-${i}`);</p>
-<p class="p1"><span class="Apple-converted-space">                </span>if (ans === practiceSentences[i].ans) {</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>correct++;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>blank.style.borderColor = '#22c55e';</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>blank.style.color = '#22c55e';</p>
-<p class="p1"><span class="Apple-converted-space">                </span>} else {</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>blank.style.borderColor = '#ef4444';</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>blank.style.color = '#ef4444';</p>
-<p class="p1"><span class="Apple-converted-space">                </span>}</p>
-<p class="p1"><span class="Apple-converted-space">            </span>});</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const res = document.getElementById('practice-result');</p>
-<p class="p1"><span class="Apple-converted-space">            </span>res.textContent = `Sizning natijangiz: ${correct} / 5`;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>res.className = correct === 5 ? "mt-4 text-center font-bold text-2xl text-green-500" : "mt-4 text-center font-bold text-2xl text-orange-500";</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>// Vocab Test Logic</p>
-<p class="p1"><span class="Apple-converted-space">        </span>function generateVocabQuiz() {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>// Shuffle ALL vocab words</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const shuffled = [...vocabData].sort(() =&gt; 0.5 - Math.random());</p>
-<p class="p1"><span class="Apple-converted-space">            </span>generatedVocabQuiz = shuffled;</p>
-<p class="p2"><span class="Apple-converted-space">            </span></p>
-<p class="p1"><span class="Apple-converted-space">            </span>// Re-initialize selections array to match full vocab size</p>
-<p class="p1"><span class="Apple-converted-space">            </span>vocabSelections = Array(generatedVocabQuiz.length).fill(null);</p>
-<p class="p2"><span class="Apple-converted-space">            </span></p>
-<p class="p1"><span class="Apple-converted-space">            </span>const container = document.getElementById('vocab-test-container');</p>
-<p class="p1"><span class="Apple-converted-space">            </span>let html = '';</p>
-<p class="p2"><span class="Apple-converted-space">            </span></p>
-<p class="p1"><span class="Apple-converted-space">            </span>generatedVocabQuiz.forEach((q, i) =&gt; {</p>
-<p class="p1"><span class="Apple-converted-space">                </span>// Get 3 random wrong options from the rest of the vocab</p>
-<p class="p1"><span class="Apple-converted-space">                </span>const wrongs = vocabData.filter(v =&gt; v.uz !== q.uz).sort(() =&gt; 0.5 - Math.random()).slice(0, 3);</p>
-<p class="p1"><span class="Apple-converted-space">                </span>const options = [...wrongs, q].sort(() =&gt; 0.5 - Math.random());</p>
-<p class="p2"><span class="Apple-converted-space">                </span></p>
-<p class="p1"><span class="Apple-converted-space">                </span>html += `</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="p-4 border-b border-gray-100 pb-6" id="v-qblock-${i}"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-xl mb-4 font-bold text-gray-800"&gt;${i + 1}. &lt;span class="text-3xl text-orange-600 mx-2"&gt;${q.h}&lt;/span&gt;&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="grid grid-cols-1 sm:grid-cols-2 gap-3"&gt;`;</p>
-<p class="p2"><span class="Apple-converted-space">                </span></p>
-<p class="p1"><span class="Apple-converted-space">                </span>options.forEach((opt, optIndex) =&gt; {</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>const isCorrect = opt.uz === q.uz;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>html += `&lt;button onclick="selectVocabAns(${i}, ${isCorrect}, this)" class="v-opt-${i} option-btn w-full text-left p-4 rounded-xl border-2 border-gray-200 font-medium hover:border-orange-400 hover:bg-orange-50"&gt;${opt.uz}&lt;/button&gt;`;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>});</p>
-<p class="p2"><span class="Apple-converted-space">                </span></p>
-<p class="p1"><span class="Apple-converted-space">                </span>html += `&lt;/div&gt;&lt;/div&gt;`;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>});</p>
-<p class="p1"><span class="Apple-converted-space">            </span>container.innerHTML = html;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>function selectVocabAns(qIndex, isCorrect, btnEl) {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>vocabSelections[qIndex] = { isCorrect, btn: btnEl };</p>
-<p class="p1"><span class="Apple-converted-space">            </span>// Highlight selected visually during taking</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const buttons = document.querySelectorAll(`.v-opt-${qIndex}`);</p>
-<p class="p1"><span class="Apple-converted-space">            </span>buttons.forEach(b =&gt; {</p>
-<p class="p1"><span class="Apple-converted-space">                </span>b.classList.remove('border-orange-500', 'bg-orange-100');</p>
-<p class="p1"><span class="Apple-converted-space">            </span>});</p>
-<p class="p1"><span class="Apple-converted-space">            </span>btnEl.classList.add('border-orange-500', 'bg-orange-100');</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>function checkVocabTest() {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>let correctCount = 0;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>vocabSelections.forEach((sel, i) =&gt; {</p>
-<p class="p1"><span class="Apple-converted-space">                </span>const buttons = document.querySelectorAll(`.v-opt-${i}`);</p>
-<p class="p1"><span class="Apple-converted-space">                </span>buttons.forEach(b =&gt; b.classList.add('disabled')); // lock answers</p>
-<p class="p2"><span class="Apple-converted-space">                </span></p>
-<p class="p1"><span class="Apple-converted-space">                </span>if (sel) {</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>if (sel.isCorrect) {</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>correctCount++;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>sel.btn.classList.add('correct');</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>sel.btn.classList.remove('border-orange-500', 'bg-orange-100');</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>} else {</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>sel.btn.classList.add('wrong');</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>sel.btn.classList.remove('border-orange-500', 'bg-orange-100');</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>// visually show correct</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>buttons.forEach(b =&gt; {</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>if(b.textContent === generatedVocabQuiz[i].uz) {</p>
-<p class="p1"><span class="Apple-converted-space">                                </span>b.classList.add('border-green-500', 'bg-green-50', 'text-green-700');</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>}</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>});</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>}</p>
-<p class="p1"><span class="Apple-converted-space">                </span>}</p>
-<p class="p1"><span class="Apple-converted-space">            </span>});</p>
-<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('vocab-test-result').textContent = `Sizning natijangiz: ${correctCount} / ${vocabData.length}`;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>// Grammar Test Logic</p>
-<p class="p1"><span class="Apple-converted-space">        </span>function generateGrammarQuiz() {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const container = document.getElementById('grammar-test-container');</p>
-<p class="p1"><span class="Apple-converted-space">            </span>let html = '';</p>
-<p class="p2"><span class="Apple-converted-space">            </span></p>
-<p class="p1"><span class="Apple-converted-space">            </span>grammarQuizData.forEach((q, i) =&gt; {</p>
-<p class="p1"><span class="Apple-converted-space">                </span>const shuffledOpts = [...q.opts].sort(() =&gt; 0.5 - Math.random());</p>
-<p class="p1"><span class="Apple-converted-space">                </span>const correctAnsText = q.opts[q.a];</p>
-<p class="p2"><span class="Apple-converted-space">                </span></p>
-<p class="p1"><span class="Apple-converted-space">                </span>html += `</p>
-<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="p-4 border-b border-gray-100 pb-6" id="g-qblock-${i}"&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;p class="text-xl mb-4 font-bold text-gray-800"&gt;${i + 1}. ${q.q}&lt;/p&gt;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>&lt;div class="grid grid-cols-2 sm:grid-cols-4 gap-3"&gt;`;</p>
-<p class="p2"><span class="Apple-converted-space">                </span></p>
-<p class="p1"><span class="Apple-converted-space">                </span>shuffledOpts.forEach((opt) =&gt; {</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>const isCorrect = opt === correctAnsText;</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>html += `&lt;button onclick="selectGrammarAns(${i}, ${isCorrect}, this)" class="g-opt-${i} option-btn w-full text-center p-3 rounded-xl border-2 border-gray-200 font-medium hover:border-orange-400 hover:bg-orange-50 text-lg"&gt;${opt}&lt;/button&gt;`;</p>
-<p class="p1"><span class="Apple-converted-space">                </span>});</p>
-<p class="p2"><span class="Apple-converted-space">                </span></p>
-<p class="p1"><span class="Apple-converted-space">                </span>html += `&lt;/div&gt;&lt;/div&gt;`;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>});</p>
-<p class="p1"><span class="Apple-converted-space">            </span>container.innerHTML = html;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>function selectGrammarAns(qIndex, isCorrect, btnEl) {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>grammarSelections[qIndex] = { isCorrect, btn: btnEl, text: btnEl.textContent };</p>
-<p class="p1"><span class="Apple-converted-space">            </span>const buttons = document.querySelectorAll(`.g-opt-${qIndex}`);</p>
-<p class="p1"><span class="Apple-converted-space">            </span>buttons.forEach(b =&gt; {</p>
-<p class="p1"><span class="Apple-converted-space">                </span>b.classList.remove('border-orange-500', 'bg-orange-100');</p>
-<p class="p1"><span class="Apple-converted-space">            </span>});</p>
-<p class="p1"><span class="Apple-converted-space">            </span>btnEl.classList.add('border-orange-500', 'bg-orange-100');</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>function checkGrammarTest() {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>let correctCount = 0;</p>
-<p class="p1"><span class="Apple-converted-space">            </span>grammarSelections.forEach((sel, i) =&gt; {</p>
-<p class="p1"><span class="Apple-converted-space">                </span>const buttons = document.querySelectorAll(`.g-opt-${i}`);</p>
-<p class="p1"><span class="Apple-converted-space">                </span>buttons.forEach(b =&gt; b.classList.add('disabled'));</p>
-<p class="p2"><span class="Apple-converted-space">                </span></p>
-<p class="p1"><span class="Apple-converted-space">                </span>const correctText = grammarQuizData[i].opts[grammarQuizData[i].a];</p>
-<p class="p2"><span class="Apple-converted-space">                </span></p>
-<p class="p1"><span class="Apple-converted-space">                </span>if (sel) {</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>if (sel.isCorrect) {</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>correctCount++;</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>sel.btn.classList.add('correct');</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>sel.btn.classList.remove('border-orange-500', 'bg-orange-100');</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>} else {</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>sel.btn.classList.add('wrong');</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>sel.btn.classList.remove('border-orange-500', 'bg-orange-100');</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>buttons.forEach(b =&gt; {</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>if(b.textContent === correctText) {</p>
-<p class="p1"><span class="Apple-converted-space">                                </span>b.classList.add('border-green-500', 'bg-green-50', 'text-green-700');</p>
-<p class="p1"><span class="Apple-converted-space">                            </span>}</p>
-<p class="p1"><span class="Apple-converted-space">                        </span>});</p>
-<p class="p1"><span class="Apple-converted-space">                    </span>}</p>
-<p class="p1"><span class="Apple-converted-space">                </span>}</p>
-<p class="p1"><span class="Apple-converted-space">            </span>});</p>
-<p class="p1"><span class="Apple-converted-space">            </span>document.getElementById('grammar-test-result').textContent = `Sizning natijangiz: ${correctCount} / 15`;</p>
-<p class="p1"><span class="Apple-converted-space">        </span>}</p>
-<p class="p2"><br></p>
-<p class="p1"><span class="Apple-converted-space">        </span>// Initialization</p>
-<p class="p1"><span class="Apple-converted-space">        </span>window.addEventListener('DOMContentLoaded', () =&gt; {</p>
-<p class="p1"><span class="Apple-converted-space">            </span>updateCardUI();</p>
-<p class="p1"><span class="Apple-converted-space">            </span>renderDialogues();</p>
-<p class="p1"><span class="Apple-converted-space">            </span>renderGrammar();</p>
-<p class="p1"><span class="Apple-converted-space">            </span>renderPractice();</p>
-<p class="p1"><span class="Apple-converted-space">            </span>generateVocabQuiz();</p>
-<p class="p1"><span class="Apple-converted-space">            </span>generateGrammarQuiz();</p>
-<p class="p1"><span class="Apple-converted-space">        </span>});</p>
-<p class="p1"><span class="Apple-converted-space">    </span>&lt;/script&gt;</p>
-<p class="p1">&lt;/body&gt;</p>
-<p class="p1">&lt;/html&gt;</p>
+<body class="bg-slate-50 text-slate-800 font-sans min-h-screen flex flex-col">
+
+    <!-- Header -->
+    <header class="bg-orange-500 text-white shadow-md text-center py-6 px-4">
+        <h1 class="text-3xl font-bold mb-2">其他都没什么问题</h1>
+        <h2 class="text-xl font-medium opacity-90">Dilfuza Kāng lǎo shī bilan xitoy tilini o'rganmiz</h2>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm sticky top-0 z-10">
+        <div class="max-w-5xl mx-auto px-4 flex overflow-x-auto gap-2 py-3 scrollbar-hide">
+            <button onclick="switchTab('flashcards')" id="tab-flashcards" class="tab-btn active flex-shrink-0 px-4 py-2 rounded-full border-2 border-orange-200 text-orange-600 font-semibold hover:bg-orange-50">Lug'at</button>
+            <button onclick="switchTab('dialogues')" id="tab-dialogues" class="tab-btn flex-shrink-0 px-4 py-2 rounded-full border-2 border-orange-200 text-orange-600 font-semibold hover:bg-orange-50">Matnlar</button>
+            <button onclick="switchTab('grammar')" id="tab-grammar" class="tab-btn flex-shrink-0 px-4 py-2 rounded-full border-2 border-orange-200 text-orange-600 font-semibold hover:bg-orange-50">Grammatika</button>
+            <button onclick="switchTab('practice')" id="tab-practice" class="tab-btn flex-shrink-0 px-4 py-2 rounded-full border-2 border-orange-200 text-orange-600 font-semibold hover:bg-orange-50">Mashqlar</button>
+            <button onclick="switchTab('vocabTest')" id="tab-vocabTest" class="tab-btn flex-shrink-0 px-4 py-2 rounded-full border-2 border-orange-200 text-orange-600 font-semibold hover:bg-orange-50">Lug'at Testi</button>
+            <button onclick="switchTab('grammarTest')" id="tab-grammarTest" class="tab-btn flex-shrink-0 px-4 py-2 rounded-full border-2 border-orange-200 text-orange-600 font-semibold hover:bg-orange-50">Grammatika Testi</button>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="flex-grow max-w-4xl mx-auto w-full p-4 md:p-6 mb-10">
+        
+        <!-- Flashcards Section -->
+        <section id="sec-flashcards" class="block">
+            <div class="flex flex-col items-center gap-6 mt-8">
+                <div class="text-center text-gray-500 font-medium" id="flashcard-counter">1 / 21</div>
+                
+                <!-- Card Container -->
+                <div class="w-80 h-96 perspective-1000 cursor-pointer" onclick="flipCard()">
+                    <div id="flashcard-inner" class="relative w-full h-full transform-style-3d transition-transform rounded-2xl shadow-xl">
+                        <!-- Front (Hanzi, Pinyin, Audio) -->
+                        <div class="absolute w-full h-full backface-hidden bg-white rounded-2xl border-2 border-orange-100 flex flex-col items-center justify-center p-6">
+                            <button onclick="playAudioFromCard(event)" class="absolute top-4 right-4 p-2 bg-orange-100 text-orange-500 rounded-full hover:bg-orange-200 transition-colors">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.536 8.464a5 5 0 010 7.072M18.364 5.636a9 9 0 010 12.728M11 5L6 9H2v6h4l5 4V5z" />
+                                </svg>
+                            </button>
+                            <h3 id="card-hanzi" class="text-6xl font-bold text-gray-800 mb-4 tracking-wider"></h3>
+                            <p id="card-pinyin" class="text-2xl text-gray-500"></p>
+                        </div>
+                        <!-- Back (Translations) -->
+                        <div class="absolute w-full h-full backface-hidden rotate-y-180 bg-orange-50 rounded-2xl border-2 border-orange-200 flex flex-col items-center justify-center p-6 text-center">
+                            <div class="mb-4 w-full">
+                                <span class="text-sm font-bold text-orange-500 uppercase">O'zbekcha</span>
+                                <p id="card-uz" class="text-xl font-semibold text-gray-800 mt-1"></p>
+                            </div>
+                            <div class="mb-4 w-full">
+                                <span class="text-sm font-bold text-blue-500 uppercase">Русский</span>
+                                <p id="card-ru" class="text-lg text-gray-800 mt-1"></p>
+                            </div>
+                            <div class="w-full">
+                                <span class="text-sm font-bold text-green-500 uppercase">English</span>
+                                <p id="card-en" class="text-lg text-gray-800 mt-1"></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Controls -->
+                <div class="flex gap-4 mt-4">
+                    <button onclick="prevCard()" class="px-6 py-3 bg-white border border-gray-300 text-gray-700 rounded-full font-bold shadow-sm hover:bg-gray-50 active:scale-95 transition-transform">&larr; Oldingi</button>
+                    <button onclick="nextCard()" class="px-6 py-3 bg-orange-500 text-white rounded-full font-bold shadow-sm hover:bg-orange-600 active:scale-95 transition-transform">Keyingi &rarr;</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dialogues Section -->
+        <section id="sec-dialogues" class="hidden space-y-8">
+            <div id="dialogues-container" class="space-y-8"></div>
+        </section>
+
+        <!-- Grammar Section -->
+        <section id="sec-grammar" class="hidden space-y-6">
+            <div id="grammar-container" class="space-y-6"></div>
+        </section>
+
+        <!-- Practice Section (Fill in the blanks) -->
+        <section id="sec-practice" class="hidden">
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
+                <h3 class="text-2xl font-bold text-gray-800 mb-6">So'zlarni mos o'ringa qo'ying</h3>
+                
+                <div class="mb-6 flex flex-wrap gap-3" id="practice-options">
+                    <!-- Options populated by JS -->
+                </div>
+
+                <div class="space-y-6 text-lg text-gray-700" id="practice-sentences">
+                    <!-- Sentences populated by JS -->
+                </div>
+                
+                <button onclick="checkPractice()" class="mt-8 w-full bg-orange-500 text-white font-bold py-3 rounded-xl hover:bg-orange-600 transition-colors">Tekshirish</button>
+                <p id="practice-result" class="mt-4 text-center font-bold text-lg"></p>
+            </div>
+        </section>
+
+        <!-- Vocab Test Section -->
+        <section id="sec-vocabTest" class="hidden">
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
+                <h3 class="text-2xl font-bold text-gray-800 mb-2">Lug'at Testi</h3>
+                <p class="text-gray-500 mb-6">Ushbu so'zning to'g'ri tarjimasini tanlang:</p>
+                <div id="vocab-test-container" class="space-y-8"></div>
+                <button onclick="checkVocabTest()" class="mt-8 w-full bg-orange-500 text-white font-bold py-3 rounded-xl hover:bg-orange-600 transition-colors">Natijani ko'rish</button>
+                <p id="vocab-test-result" class="mt-4 text-center font-bold text-2xl text-orange-600"></p>
+            </div>
+        </section>
+
+        <!-- Grammar Test Section -->
+        <section id="sec-grammarTest" class="hidden">
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
+                <h3 class="text-2xl font-bold text-gray-800 mb-6">Grammatika Testi</h3>
+                <div id="grammar-test-container" class="space-y-8"></div>
+                <button onclick="checkGrammarTest()" class="mt-8 w-full bg-orange-500 text-white font-bold py-3 rounded-xl hover:bg-orange-600 transition-colors">Natijani ko'rish</button>
+                <p id="grammar-test-result" class="mt-4 text-center font-bold text-2xl text-orange-600"></p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-gray-400 py-6 text-center mt-auto border-t border-gray-700">
+        <p class="font-medium text-gray-300">HSK 3 Standard Course - Lesson 15</p>
+        <p class="mt-2 text-sm">&copy; 2026 Dilfuza Kāng lǎo shī (telegram@diffila)</p>
+    </footer>
+
+    <script>
+        // Data Structures
+        const vocabData = [
+            { h: "留学", p: "liúxué", uz: "O'qishga ketmoq", ru: "Учиться за границей", en: "Study abroad" },
+            { h: "水平", p: "shuǐpíng", uz: "Daraja", ru: "Уровень", en: "Level" },
+            { h: "提高", p: "tígāo", uz: "Oshirmoq", ru: "Повышать", en: "Improve" },
+            { h: "练习", p: "liànxí", uz: "Mashq qilmoq", ru: "Упражняться", en: "Exercise / Practice" },
+            { h: "完成", p: "wánchéng", uz: "Tugatmoq", ru: "Завершить", en: "Complete" },
+            { h: "句子", p: "jùzi", uz: "Gap", ru: "Предложение", en: "Sentence" },
+            { h: "其他", p: "qítā", uz: "Boshqa", ru: "Другой", en: "Other" },
+            { h: "发", p: "fā", uz: "Jo'natmoq", ru: "Отправлять", en: "Send" },
+            { h: "要求", p: "yāoqiú", uz: "Talab", ru: "Требование", en: "Requirement" },
+            { h: "注意", p: "zhùyì", uz: "Diqqat qilmoq", ru: "Обращать внимание", en: "Pay attention" },
+            { h: "上网", p: "shàngwǎng", uz: "Internetga kirmoq", ru: "Заходить в интернет", en: "Surf the internet" },
+            { h: "除了", p: "chúle", uz: "...dan tashqari", ru: "Кроме", en: "Except / Besides" },
+            { h: "新闻", p: "xīnwén", uz: "Yangilik", ru: "Новости", en: "News" },
+            { h: "花", p: "huā", uz: "Sarflamoq", ru: "Тратить", en: "Spend" },
+            { h: "极", p: "jí (le)", uz: "Juda, nihoyatda", ru: "Чрезвычайно", en: "Extremely" },
+            { h: "节日", p: "jiérì", uz: "Bayram", ru: "Праздник", en: "Festival" },
+            { h: "举行", p: "jǔxíng", uz: "O'tkazmoq", ru: "Проводить", en: "Hold (an event)" },
+            { h: "世界", p: "shìjiè", uz: "Dunyo", ru: "Мир", en: "World" },
+            { h: "街道", p: "jiēdào", uz: "Ko'cha", ru: "Улица", en: "Street" },
+            { h: "各", p: "gè", uz: "Har bir", ru: "Каждый", en: "Each / Every" },
+            { h: "文化", p: "wénhuà", uz: "Madaniyat", ru: "Культура", en: "Culture" }
+        ];
+
+        const dialoguesData = [
+            {
+                title: "在办公室 / Ofisda",
+                lines: [
+                    { sp: "大山", h: "老师，我来中国留学两年了，但是我的汉语水平提高得一点儿也不快啊。", uz: "Ustoz, men Xitoyga o'qishga kelganimga ikki yil bo'ldi, lekin xitoy tili darajam tez oshmayapti.", ru: "Учитель, я учусь в Китае два года, но мой уровень китайского совсем не растет быстро.", en: "Teacher, I have been studying in China for two years, but my Chinese level is not improving fast at all." },
+                    { sp: "老师", h: "你每天认真学习，做练习、完成作业，一直不错啊。", uz: "Siz har kuni astoydil o'qiysiz, mashqlarni bajarasiz, vazifalarni tugatasiz, doim hammasi yaxshi-ku.", ru: "Вы каждый день усердно учитесь, делаете упражнения, выполняете задания, всегда все хорошо.", en: "You study hard every day, do exercises, finish homework, it's always been good." },
+                    { sp: "大山", h: "这是我昨天的作业，您帮我看看对不对。", uz: "Bu kechagi vazifam, to'g'ri yozganimni ko'rib bering.", ru: "Это мое вчерашнее задание, помогите проверить, правильно ли.", en: "This is my yesterday's homework, please help me see if it's correct." },
+                    { sp: "老师", h: "写得不错，除了这个句子意思有些不清楚外，其他都没什么问题。", uz: "Yaxshi yozilibdi, shu gapning ma'nosi biroz noaniqligidan tashqari, boshqa muammo yo'q.", ru: "Написано неплохо, кроме того, что смысл этого предложения немного неясен, в остальном проблем нет.", en: "Well written, except the meaning of this sentence is a bit unclear, there are no other problems." },
+                    { sp: "大山", h: "谢谢老师！", uz: "Rahmat, ustoz!", ru: "Спасибо, учитель!", en: "Thank you, teacher!" },
+                    { sp: "老师", h: "以后有什么不明白的地方，可以给我打电话或者发电子邮件。", uz: "Keyinchalik tushunarsiz joylari bo'lsa, menga qo'ng'iroq qilishingiz yoki elektron pochta jo'natishingiz mumkin.", ru: "Если в будущем будет что-то непонятно, можете позвонить мне или отправить email.", en: "If there is anything you don't understand in the future, you can call me or send an email." }
+                ]
+            },
+            {
+                title: "在教室 / Sinfxonada",
+                lines: [
+                    { sp: "学生", h: "老师，除了小云，其他人都来了。", uz: "Ustoz, Siaoyundan tashqari hamma keldi.", ru: "Учитель, кроме Сяоюнь, пришли все.", en: "Teacher, besides Xiaoyun, everyone else is here." },
+                    { sp: "老师", h: "比赛马上就要开始了，小云怎么还没来？", uz: "Musobaqa hozir boshlanadi, nega Siaoyun hali kelmadi?", ru: "Соревнование вот-вот начнется, почему Сяоюнь еще не пришла?", en: "The match is about to start, why hasn't Xiaoyun come yet?" },
+                    { sp: "学生", h: "刚才给她打电话了，她在路上呢。", uz: "Hozirgina unga qo'ng'iroq qildim, u yo'lda ekan.", ru: "Только что звонили ей, она в пути.", en: "Just called her, she is on the way." },
+                    { sp: "老师", h: "不等她了，我先给大家讲讲这次比赛的要求和一些需要注意的地方。", uz: "Uni kutmaymiz, men avval hammaga bu musobaqaning talablari va e'tibor qaratish kerak bo'lgan ba'zi joylarini tushuntirib beraman.", ru: "Не будем ее ждать, я сначала расскажу всем о требованиях этого соревнования и на что обратить внимание.", en: "Let's not wait for her, I'll first tell everyone the requirements of this match and some things to note." },
+                    { sp: "学生", h: "老师，您放心，今天的比赛我们一定能拿第一。", uz: "Ustoz, xotirjam bo'ling, bugungi musobaqada biz albatta birinchi o'rinni olamiz.", ru: "Учитель, не волнуйтесь, в сегодняшнем соревновании мы точно займем первое место.", en: "Teacher, don't worry, we will definitely get first place in today's match." }
+                ]
+            },
+            {
+                title: "在休息室 / Dam olish xonasida",
+                lines: [
+                    { sp: "同事", h: "现在用电脑上网真方便啊！", uz: "Hozir kompyuterda internetga kirish juda qulay!", ru: "Сейчас пользоваться интернетом на компьютере так удобно!", en: "It is so convenient to use a computer to surf the internet now!" },
+                    { sp: "小刚", h: "是啊，除了看新闻，人们还可以在网上听歌、看电影、买东西。", uz: "Ha, yangiliklarni ko'rishdan tashqari, odamlar internetda qo'shiq eshitishlari, kino ko'rishlari, narsalar sotib olishlari ham mumkin.", ru: "Да, кроме просмотра новостей, люди могут слушать музыку, смотреть фильмы, покупать вещи в интернете.", en: "Yes, besides reading news, people can also listen to songs, watch movies, and buy things online." },
+                    { sp: "同事", h: "对了，你从网上买的那件衣服呢？怎么没见你穿？", uz: "Aytgancha, internetdan sotib olgan kiyimingiz qani? Nega kiyganingizni ko'rmadim?", ru: "Кстати, где та одежда, которую ты купил в интернете? Почему не вижу на тебе?", en: "By the way, where are the clothes you bought online? Why haven't I seen you wear them?" },
+                    { sp: "小刚", h: "那件衣服我穿着有点儿小，给我弟弟了。", uz: "U kiyim menga biroz kichkina keldi, ukamga berdim.", ru: "Та одежда оказалась мне маловата, отдал младшему брату.", en: "Those clothes were a bit small for me, I gave them to my younger brother." },
+                    { sp: "同事", h: "他满意吗？", uz: "U xursandmi?", ru: "Он доволен?", en: "Is he satisfied?" },
+                    { sp: "小刚", h: "不用花钱，还有新衣服穿，他满意极了。", uz: "Pul sarflamay, yangi kiyim kiydi, u judayam xursand.", ru: "Не тратя денег, получить новую одежду, он очень доволен.", en: "Without spending money, having new clothes to wear, he is extremely satisfied." }
+                ]
+            },
+            {
+                title: "关于节日 / Bayram haqida",
+                lines: [
+                    { sp: "旁白", h: "除了春节、中秋节以外，啤酒节也是这里很重要的一个节日。这个地方每年夏天都要举行一次啤酒节。在啤酒节上，你可以喝到世界上不同地方的啤酒。除了喝啤酒，你还可以在街道两边看到世界上不同地方的歌舞。你想不想了解世界各个地方的啤酒文化？来这里的啤酒节看看吧。", uz: "Bahor bayrami, Kuz o'rtasi bayramidan tashqari, Pivo bayrami ham bu yerdagi muhim bayramlardan biridir. Bu joyda har yozda bir marta pivo bayrami o'tkaziladi. Pivo bayramida siz dunyoning turli joylaridagi pivolarni tatib ko'rishingiz mumkin. Pivo ichishdan tashqari, ko'chaning ikki chetida dunyoning turli joylaridagi qo'shiq va raqslarni ko'rishingiz mumkin. Dunyoning turli joylaridagi pivo madaniyati bilan tanishishni xohlaysizmi? Bu yerdagi pivo bayramiga kelib ko'ring.", ru: "Кроме Праздника весны и Праздника середины осени, Фестиваль пива также является важным праздником здесь. В этом месте каждое лето проводится фестиваль пива. На фестивале пива вы можете попробовать пиво из разных уголков мира. Кроме питья пива, по обеим сторонам улицы вы можете увидеть песни и танцы из разных уголков мира. Хотите узнать о пивной культуре разных мест мира? Приходите посмотреть на здешний фестиваль пива.", en: "Besides the Spring Festival and Mid-Autumn Festival, the Beer Festival is also a very important festival here. A beer festival is held here once every summer. At the beer festival, you can drink beer from different places in the world. Besides drinking beer, you can also see songs and dances from different places in the world on both sides of the street. Do you want to learn about the beer culture of various places in the world? Come and see the beer festival here." }
+                ]
+            }
+        ];
+
+        const grammarData = [
+            {
+                h: "1. 除了…(以外)，都/还/也…",
+                uz: "\"...dan tashqari\" ma'nosini bildiradi. \"都\" (hammasi) qolganlari bir xilligini bildirsa, \"还/也\" (ham) qo'shimcha ekanligini bildiradi.",
+                ru: "Означает «кроме / помимо». «都» указывает на общее сходство остальных, а «还/也» означает дополнение.",
+                en: "Means 'except/besides'. '都' indicates similarity for the rest, while '还/也' indicates an addition.",
+                ex_h: "除了他以外，大家都来了。 / 除了唱歌以外，他还喜欢跳舞。",
+                ex_u: "Undan tashqari hamma keldi. / Qo'shiq aytishdan tashqari, u raqsga tushishni ham yaxshi ko'radi."
+            },
+            {
+                h: "2. 疑问代词活用: 什么",
+                uz: "\"什么\" so'roq olmoshi aniq bo'lmagan shaxs yoki narsani ifodalash uchun ishlatilishi mumkin (biror nima).",
+                ru: "Вопросительное местоимение «什么» может использоваться для обозначения неопределенного лица или вещи (что-то).",
+                en: "The interrogative pronoun '什么' can be used to refer to an uncertain person or thing (something).",
+                ex_h: "以后有什么不明白的地方，可以给我打电话。",
+                ex_u: "Keyinchalik biror tushunarsiz joyi bo'lsa, menga qo'ng'iroq qilishingiz mumkin."
+            },
+            {
+                h: "3. 程度的表达：极了",
+                uz: "\"极了\" so'zi sifat yoki fe'ldan keyin kelib, \"juda, nihoyatda\" degan ma'noni (eng yuqori daraja) bildiradi.",
+                ru: "«极了» ставится после прилагательного или глагола, чтобы выразить «очень, чрезвычайно» (высшую степень).",
+                en: "'极了' comes after an adjective or verb to mean 'extremely' (the highest degree).",
+                ex_h: "他满意极了。",
+                ex_u: "U judayam xursand (qoniqqan)."
+            }
+        ];
+
+        const practiceSentences = [
+            { text: "1. 王经理，电子邮件我已经给您（___）过去了。", ans: "发" },
+            { text: "2. 你每天跟谁（___）口语？", ans: "练习" },
+            { text: "3. 已经夜里12点多了，但是今天的作业我还没（___）。", ans: "完成" },
+            { text: "4. 这个月我的钱都（___）完了，不能再买新衣服了。", ans: "花" },
+            { text: "5. 我在这里只学了三个月汉语，但是水平（___）了不少。", ans: "提高" }
+        ];
+
+        const grammarQuizData = [
+            { q: "我们班除了大山，其他人都（   ）。", opts: ["来了", "来", "去", "不"], a: 0 },
+            { q: "以后有（   ）不明白的地方，可以给我打电话。", opts: ["什么", "怎么", "哪个", "几"], a: 0 },
+            { q: "这个月钱都花完了，不能（   ）买新衣服了。", opts: ["再", "又", "还", "也"], a: 0 },
+            { q: "除了星期天，他每天（   ）工作。", opts: ["都", "还", "又", "也"], a: 0 },
+            { q: "外面冷（   ），我们别出去了。", opts: ["极了", "很", "非常", "极"], a: 0 },
+            { q: "这个句子意思有些不清楚（   ），其他都没问题。", opts: ["外", "里", "中", "前"], a: 0 },
+            { q: "刚才电视上的那条新闻真有（   ）。", opts: ["意思", "问题", "要求", "注意"], a: 0 },
+            { q: "这件新衣服我满意（   ）。", opts: ["极了", "十分", "太", "最"], a: 0 },
+            { q: "除了唱歌，他（   ）喜欢跳舞。", opts: ["还", "都", "不", "很"], a: 0 },
+            { q: "那个饭馆有没有（   ）特别好吃的菜？", opts: ["什么", "怎么", "哪儿", "为什么"], a: 0 },
+            { q: "周末你有没有（   ）打算？", opts: ["什么", "为什么", "怎么", "哪"], a: 0 },
+            { q: "除了这个以外，别的我（   ）懂了。", opts: ["都", "还", "再", "极了"], a: 0 },
+            { q: "小狗可爱（   ）。", opts: ["极了", "很", "非常", "特别"], a: 0 },
+            { q: "汉字除了这个以外，其他的我（   ）认识。", opts: ["都", "还", "也", "再"], a: 0 },
+            { q: "上网除了看新闻，还（   ）听音乐。", opts: ["可以", "能不能", "会", "有"], a: 0 }
+        ];
+
+        // State variables
+        let currentCardIndex = 0;
+        let selectedPracticeWord = null;
+        let practiceAnswers = Array(5).fill(null);
+        let vocabSelections = [];
+        let grammarSelections = Array(15).fill(null);
+        let generatedVocabQuiz = [];
+
+        // Utilities
+        function playAudio(text) {
+            if ('speechSynthesis' in window) {
+                window.speechSynthesis.cancel();
+                const utterance = new SpeechSynthesisUtterance(text);
+                utterance.lang = 'zh-CN';
+                utterance.rate = 0.9;
+                window.speechSynthesis.speak(utterance);
+            }
+        }
+
+        function playAudioFromCard(event) {
+            event.stopPropagation(); // prevent flipping
+            playAudio(vocabData[currentCardIndex].h);
+        }
+
+        // Tabs
+        function switchTab(tabId) {
+            document.querySelectorAll('section').forEach(sec => sec.classList.add('hidden'));
+            document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+            
+            document.getElementById(`sec-${tabId}`).classList.remove('hidden');
+            document.getElementById(`tab-${tabId}`).classList.add('active');
+            
+            if (tabId === 'flashcards') updateCardUI();
+        }
+
+        // Flashcards Logic
+        function updateCardUI() {
+            const card = vocabData[currentCardIndex];
+            document.getElementById('card-hanzi').textContent = card.h;
+            document.getElementById('card-pinyin').textContent = card.p;
+            document.getElementById('card-uz').textContent = card.uz;
+            document.getElementById('card-ru').textContent = card.ru;
+            document.getElementById('card-en').textContent = card.en;
+            document.getElementById('flashcard-counter').textContent = `${currentCardIndex + 1} / ${vocabData.length}`;
+            
+            const inner = document.getElementById('flashcard-inner');
+            inner.classList.remove('rotate-y-180');
+        }
+
+        function flipCard() {
+            const inner = document.getElementById('flashcard-inner');
+            inner.classList.toggle('rotate-y-180');
+        }
+
+        function nextCard() {
+            currentCardIndex = (currentCardIndex + 1) % vocabData.length;
+            updateCardUI();
+        }
+
+        function prevCard() {
+            currentCardIndex = (currentCardIndex - 1 + vocabData.length) % vocabData.length;
+            updateCardUI();
+        }
+
+        // Render Dialogues
+        function renderDialogues() {
+            const container = document.getElementById('dialogues-container');
+            let html = '';
+            dialoguesData.forEach(dialogue => {
+                html += `<div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
+                    <h3 class="text-xl font-bold text-gray-800 mb-4 border-b pb-2">${dialogue.title}</h3>
+                    <div class="space-y-4">`;
+                
+                dialogue.lines.forEach(line => {
+                    const safeH = line.h.replace(/'/g, "\\'");
+                    html += `
+                    <div class="flex flex-col sm:flex-row gap-4 p-3 rounded-lg hover:bg-orange-50 transition-colors">
+                        <div class="sm:w-1/2">
+                            <p class="text-lg text-gray-800">
+                                <span class="font-bold text-orange-600">${line.sp}:</span> 
+                                ${line.h}
+                                <button onclick="playAudio('${safeH}')" class="inline-block ml-2 text-orange-400 hover:text-orange-600">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.536 8.464a5 5 0 010 7.072M18.364 5.636a9 9 0 010 12.728M11 5L6 9H2v6h4l5 4V5z" />
+                                    </svg>
+                                </button>
+                            </p>
+                        </div>
+                        <div class="sm:w-1/2 text-sm text-gray-600 space-y-1 border-l-2 border-orange-100 pl-4">
+                            <p><span class="font-bold text-orange-500 uppercase text-xs">Uz:</span> ${line.uz}</p>
+                            <p><span class="font-bold text-blue-500 uppercase text-xs">Ru:</span> ${line.ru}</p>
+                            <p><span class="font-bold text-green-500 uppercase text-xs">En:</span> ${line.en}</p>
+                        </div>
+                    </div>`;
+                });
+                
+                html += `</div></div>`;
+            });
+            container.innerHTML = html;
+        }
+
+        // Render Grammar
+        function renderGrammar() {
+            const container = document.getElementById('grammar-container');
+            let html = '';
+            grammarData.forEach(item => {
+                html += `
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
+                    <h3 class="text-2xl font-bold text-orange-600 mb-4">${item.h}</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
+                        <div class="bg-orange-50 p-4 rounded-xl border border-orange-100">
+                            <span class="font-bold text-orange-500 uppercase text-xs">O'zbekcha</span>
+                            <p class="mt-1">${item.uz}</p>
+                        </div>
+                        <div class="bg-blue-50 p-4 rounded-xl border border-blue-100">
+                            <span class="font-bold text-blue-500 uppercase text-xs">Русский</span>
+                            <p class="mt-1">${item.ru}</p>
+                        </div>
+                        <div class="bg-green-50 p-4 rounded-xl border border-green-100">
+                            <span class="font-bold text-green-500 uppercase text-xs">English</span>
+                            <p class="mt-1">${item.en}</p>
+                        </div>
+                    </div>
+                    <div class="bg-gray-50 p-4 rounded-xl border border-gray-200">
+                        <p class="font-bold text-gray-700">Misol (Example):</p>
+                        <p class="text-lg text-gray-900">${item.ex_h}</p>
+                        <p class="text-gray-500">${item.ex_u}</p>
+                    </div>
+                </div>`;
+            });
+            container.innerHTML = html;
+        }
+
+        // Practice Logic
+        function renderPractice() {
+            const words = ["发", "练习", "完成", "花", "提高"];
+            const optsContainer = document.getElementById('practice-options');
+            let optsHtml = '';
+            words.forEach((w, i) => {
+                optsHtml += `<button onclick="selectPracticeWord('${w}', this)" class="px-4 py-2 bg-orange-100 text-orange-700 font-bold rounded-lg border border-orange-300 hover:bg-orange-200">${w}</button>`;
+            });
+            optsContainer.innerHTML = optsHtml;
+
+            const sContainer = document.getElementById('practice-sentences');
+            let sHtml = '';
+            practiceSentences.forEach((s, i) => {
+                const parts = s.text.split("___");
+                sHtml += `<p class="leading-loose bg-gray-50 p-3 rounded-lg border border-gray-100">${parts[0]}<span class="blank-drop" id="p-blank-${i}" onclick="fillPracticeBlank(${i})"></span>${parts[1]}</p>`;
+            });
+            sContainer.innerHTML = sHtml;
+        }
+
+        let selectedPracticeBtn = null;
+        function selectPracticeWord(word, btn) {
+            selectedPracticeWord = word;
+            if (selectedPracticeBtn) selectedPracticeBtn.classList.remove('ring-2', 'ring-orange-500');
+            selectedPracticeBtn = btn;
+            btn.classList.add('ring-2', 'ring-orange-500');
+        }
+
+        function fillPracticeBlank(index) {
+            if (!selectedPracticeWord) return;
+            const blank = document.getElementById(`p-blank-${index}`);
+            blank.textContent = selectedPracticeWord;
+            practiceAnswers[index] = selectedPracticeWord;
+            // Deselect
+            selectedPracticeWord = null;
+            if (selectedPracticeBtn) selectedPracticeBtn.classList.remove('ring-2', 'ring-orange-500');
+            selectedPracticeBtn = null;
+        }
+
+        function checkPractice() {
+            let correct = 0;
+            practiceAnswers.forEach((ans, i) => {
+                const blank = document.getElementById(`p-blank-${i}`);
+                if (ans === practiceSentences[i].ans) {
+                    correct++;
+                    blank.style.borderColor = '#22c55e';
+                    blank.style.color = '#22c55e';
+                } else {
+                    blank.style.borderColor = '#ef4444';
+                    blank.style.color = '#ef4444';
+                }
+            });
+            const res = document.getElementById('practice-result');
+            res.textContent = `Sizning natijangiz: ${correct} / 5`;
+            res.className = correct === 5 ? "mt-4 text-center font-bold text-2xl text-green-500" : "mt-4 text-center font-bold text-2xl text-orange-500";
+        }
+
+        // Vocab Test Logic
+        function generateVocabQuiz() {
+            // Shuffle ALL vocab words
+            const shuffled = [...vocabData].sort(() => 0.5 - Math.random());
+            generatedVocabQuiz = shuffled;
+            
+            // Re-initialize selections array to match full vocab size
+            vocabSelections = Array(generatedVocabQuiz.length).fill(null);
+            
+            const container = document.getElementById('vocab-test-container');
+            let html = '';
+            
+            generatedVocabQuiz.forEach((q, i) => {
+                // Get 3 random wrong options from the rest of the vocab
+                const wrongs = vocabData.filter(v => v.uz !== q.uz).sort(() => 0.5 - Math.random()).slice(0, 3);
+                const options = [...wrongs, q].sort(() => 0.5 - Math.random());
+                
+                html += `
+                <div class="p-4 border-b border-gray-100 pb-6" id="v-qblock-${i}">
+                    <p class="text-xl mb-4 font-bold text-gray-800">${i + 1}. <span class="text-3xl text-orange-600 mx-2">${q.h}</span></p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">`;
+                
+                options.forEach((opt, optIndex) => {
+                    const isCorrect = opt.uz === q.uz;
+                    html += `<button onclick="selectVocabAns(${i}, ${isCorrect}, this)" class="v-opt-${i} option-btn w-full text-left p-4 rounded-xl border-2 border-gray-200 font-medium hover:border-orange-400 hover:bg-orange-50">${opt.uz}</button>`;
+                });
+                
+                html += `</div></div>`;
+            });
+            container.innerHTML = html;
+        }
+
+        function selectVocabAns(qIndex, isCorrect, btnEl) {
+            vocabSelections[qIndex] = { isCorrect, btn: btnEl };
+            // Highlight selected visually during taking
+            const buttons = document.querySelectorAll(`.v-opt-${qIndex}`);
+            buttons.forEach(b => {
+                b.classList.remove('border-orange-500', 'bg-orange-100');
+            });
+            btnEl.classList.add('border-orange-500', 'bg-orange-100');
+        }
+
+        function checkVocabTest() {
+            let correctCount = 0;
+            vocabSelections.forEach((sel, i) => {
+                const buttons = document.querySelectorAll(`.v-opt-${i}`);
+                buttons.forEach(b => b.classList.add('disabled')); // lock answers
+                
+                if (sel) {
+                    if (sel.isCorrect) {
+                        correctCount++;
+                        sel.btn.classList.add('correct');
+                        sel.btn.classList.remove('border-orange-500', 'bg-orange-100');
+                    } else {
+                        sel.btn.classList.add('wrong');
+                        sel.btn.classList.remove('border-orange-500', 'bg-orange-100');
+                        // visually show correct
+                        buttons.forEach(b => {
+                            if(b.textContent === generatedVocabQuiz[i].uz) {
+                                b.classList.add('border-green-500', 'bg-green-50', 'text-green-700');
+                            }
+                        });
+                    }
+                }
+            });
+            document.getElementById('vocab-test-result').textContent = `Sizning natijangiz: ${correctCount} / ${vocabData.length}`;
+        }
+
+        // Grammar Test Logic
+        function generateGrammarQuiz() {
+            const container = document.getElementById('grammar-test-container');
+            let html = '';
+            
+            grammarQuizData.forEach((q, i) => {
+                const shuffledOpts = [...q.opts].sort(() => 0.5 - Math.random());
+                const correctAnsText = q.opts[q.a];
+                
+                html += `
+                <div class="p-4 border-b border-gray-100 pb-6" id="g-qblock-${i}">
+                    <p class="text-xl mb-4 font-bold text-gray-800">${i + 1}. ${q.q}</p>
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">`;
+                
+                shuffledOpts.forEach((opt) => {
+                    const isCorrect = opt === correctAnsText;
+                    html += `<button onclick="selectGrammarAns(${i}, ${isCorrect}, this)" class="g-opt-${i} option-btn w-full text-center p-3 rounded-xl border-2 border-gray-200 font-medium hover:border-orange-400 hover:bg-orange-50 text-lg">${opt}</button>`;
+                });
+                
+                html += `</div></div>`;
+            });
+            container.innerHTML = html;
+        }
+
+        function selectGrammarAns(qIndex, isCorrect, btnEl) {
+            grammarSelections[qIndex] = { isCorrect, btn: btnEl, text: btnEl.textContent };
+            const buttons = document.querySelectorAll(`.g-opt-${qIndex}`);
+            buttons.forEach(b => {
+                b.classList.remove('border-orange-500', 'bg-orange-100');
+            });
+            btnEl.classList.add('border-orange-500', 'bg-orange-100');
+        }
+
+        function checkGrammarTest() {
+            let correctCount = 0;
+            grammarSelections.forEach((sel, i) => {
+                const buttons = document.querySelectorAll(`.g-opt-${i}`);
+                buttons.forEach(b => b.classList.add('disabled'));
+                
+                const correctText = grammarQuizData[i].opts[grammarQuizData[i].a];
+                
+                if (sel) {
+                    if (sel.isCorrect) {
+                        correctCount++;
+                        sel.btn.classList.add('correct');
+                        sel.btn.classList.remove('border-orange-500', 'bg-orange-100');
+                    } else {
+                        sel.btn.classList.add('wrong');
+                        sel.btn.classList.remove('border-orange-500', 'bg-orange-100');
+                        buttons.forEach(b => {
+                            if(b.textContent === correctText) {
+                                b.classList.add('border-green-500', 'bg-green-50', 'text-green-700');
+                            }
+                        });
+                    }
+                }
+            });
+            document.getElementById('grammar-test-result').textContent = `Sizning natijangiz: ${correctCount} / 15`;
+        }
+
+        // Initialization
+        window.addEventListener('DOMContentLoaded', () => {
+            updateCardUI();
+            renderDialogues();
+            renderGrammar();
+            renderPractice();
+            generateVocabQuiz();
+            generateGrammarQuiz();
+        });
+    </script>
 </body>
 </html>
